@@ -1,0 +1,56 @@
+<!-- app/src/main/res/xml/prefs.xml -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <SwitchPreferenceCompat
+        android:key="pref_no_latency"
+        android:title="No latency (minimal buffer)"
+        android:summary="Reduce buffering to hug the live edge"
+        android:defaultValue="false" />
+
+    <EditTextPreference
+        android:key="pref_latency_ms"
+        android:title="Target latency (ms)"
+        android:defaultValue="300"
+        app:useSimpleSummaryProvider="true" />
+
+    <ListPreference
+        android:key="pref_rtsp_transport"
+        android:title="RTSP transport"
+        android:defaultValue="udp"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        app:entries="@array/rtsp_transport_names"
+        app:entryValues="@array/rtsp_transport_values"
+        app:useSimpleSummaryProvider="true" />
+
+    <!-- ONVIF: force IDR on start -->
+    <SwitchPreferenceCompat
+        android:key="pref_onvif_force_iframe"
+        android:title="Force keyframe (ONVIF) on start"
+        android:summary="Send SetSynchronizationPoint so playback starts live"
+        android:defaultValue="false" />
+
+    <EditTextPreference
+        android:key="pref_onvif_device_url"
+        android:title="ONVIF device service URL"
+        android:defaultValue="http://192.168.1.100/onvif/device_service"
+        app:useSimpleSummaryProvider="true" />
+
+    <EditTextPreference
+        android:key="pref_onvif_user"
+        android:title="ONVIF username"
+        app:useSimpleSummaryProvider="true" />
+
+    <!-- Keep this simple; we’ll set inputType in code if you want it masked -->
+    <EditTextPreference
+        android:key="pref_onvif_pass"
+        android:title="ONVIF password" />
+
+    <EditTextPreference
+        android:key="pref_onvif_profile_index"
+        android:title="Media profile index (0 = main)"
+        android:defaultValue="0"
+        app:useSimpleSummaryProvider="true" />
+
+</PreferenceScreen>

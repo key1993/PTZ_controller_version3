@@ -1,0 +1,5 @@
+<!-- app/src/main/res/values/colors.xml -->
+<resources>
+    <color name="brand_bg">#0F172A</color> <!-- slate-900 vibe -->
+    <color name="brand_accent">#7C3AED</color> <!-- purple-600 -->
+</resources>

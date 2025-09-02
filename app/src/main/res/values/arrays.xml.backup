@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="rtsp_transport_names">
+        <item>UDP (faster)</item>
+        <item>TCP (reliable)</item>
+    </string-array>
+    <string-array name="rtsp_transport_values">
+        <item>udp</item>
+        <item>tcp</item>
+    </string-array>
+
+    <string-array name="ptz_proto_names">
+        <item>VISCA over TCP</item>
+        <item>VISCA over UDP</item>
+    </string-array>
+    <string-array name="ptz_proto_values">
+        <item>visca_tcp</item>
+        <item>visca_udp</item>
+    </string-array>
+</resources>

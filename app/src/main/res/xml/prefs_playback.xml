@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Playback / latency -->
+    <PreferenceCategory android:title="Playback">
+
+        <ListPreference
+            android:key="pref_rtsp_transport"
+            android:title="RTSP transport"
+            android:defaultValue="udp"
+            app:entries="@array/rtsp_transport_names"
+            app:entryValues="@array/rtsp_transport_values"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_no_latency"
+            android:title="No latency (ultra-low buffer)"
+            android:summary="Minimize buffering for live view; may stutter on unstable networks." />
+
+        <EditTextPreference
+            android:key="pref_latency_ms"
+            android:title="Target latency (ms)"
+            android:dialogTitle="Enter latency in milliseconds"
+            android:defaultValue="500"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <!-- PTZ -->
+    <PreferenceCategory android:title="PTZ">
+
+        <EditTextPreference
+            android:key="pref_cam_host"
+            android:title="Camera host/IP"
+            android:defaultValue="192.168.1.100"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:key="pref_cam_port"
+            android:title="PTZ port"
+            android:defaultValue="52381"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:key="pref_ptz_protocol"
+            android:title="PTZ protocol"
+            android:defaultValue="visca_udp"
+            app:entries="@array/ptz_proto_names"
+            app:entryValues="@array/ptz_proto_values"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_invert_pan"
+            android:title="Invert Pan" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_invert_tilt"
+            android:title="Invert Tilt" />
+    </PreferenceCategory>
+</PreferenceScreen>

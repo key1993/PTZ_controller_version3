@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Proxy IP Address"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/etProxyIp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g., 192.168.1.100"
+        android:inputType="text"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Proxy Port"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/etProxyPort"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g., 3000"
+        android:inputType="number"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Video Stream URL"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/etVideoStreamUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="rtsp://... or udp://..."
+        android:inputType="textUri"
+        android:layout_marginTop="4dp"/>
+</LinearLayout>

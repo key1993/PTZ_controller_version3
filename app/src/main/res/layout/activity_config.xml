@@ -1,0 +1,45 @@
+<!-- app/src/main/res/layout/activity_config.xml -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="?attr/colorSurface"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:padding="16dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="How many video feeds on the main screen?"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <RadioGroup
+            android:id="@+id/feedCountGroup"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/rb1" android:text="1"/>
+            <RadioButton android:id="@+id/rb2" android:text="2"/>
+            <RadioButton android:id="@+id/rb4" android:text="4"/>
+        </RadioGroup>
+
+        <Space android:layout_width="match_parent" android:layout_height="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/feedsContainer"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Space android:layout_width="match_parent" android:layout_height="8dp"/>
+
+        <Button
+            android:id="@+id/saveButton"
+            android:text="Continue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
